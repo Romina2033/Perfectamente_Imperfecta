@@ -219,3 +219,17 @@ body:after{opacity:.08;background-image:repeating-linear-gradient(0deg,transpare
 @media(hover:hover){.home-spec:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 10px 24px #0005,0 0 18px #b8474928}.home-spec:hover::before{opacity:1;animation:home-spec-scan 1.4s linear infinite}}
 @keyframes home-spec-scan{from{transform:translateY(-22%)}to{transform:translateY(22%)}}
 @media(prefers-reduced-motion:reduce){.home-spec{transition:none}.home-spec:hover{transform:none}.home-spec:hover::before{animation:none;opacity:0}}
+.home-photo-strip{margin:48px 0 12px;padding:27px 0 0;border-top:1px solid var(--line)}
+.home-photo-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:20px}
+.home-photo-heading h2{margin:9px 0 0;color:var(--text);font:500 clamp(26px,3.5vw,40px)/1.1 'Playfair Display',Georgia,serif}
+.home-photo-heading>p{max-width:390px;margin:0;color:var(--muted);font-size:16px}
+.home-photo-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.home-photo-grid::before{content:'';position:absolute;z-index:0;left:5%;right:5%;top:47%;height:1px;background:linear-gradient(90deg,transparent,var(--red),var(--cyan),var(--red),transparent);opacity:.75;box-shadow:0 0 10px #b8474955}
+.home-photo{position:relative;z-index:1;overflow:hidden;margin:0;padding:8px;border:1px solid var(--line);background:#120e0d;transition:border-color .3s ease,box-shadow .3s ease}
+.home-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(.14) saturate(.82) contrast(1.08);transition:transform .5s ease,filter .5s ease}
+.home-photo figcaption{display:flex;flex-direction:column;gap:4px;padding:11px 3px 4px;color:var(--muted);font-size:14px;line-height:1.45}
+.home-photo figcaption span{color:var(--red);font:9px var(--mono);letter-spacing:.1em}
+@media(hover:hover){.home-photo:hover{border-color:var(--red);box-shadow:0 0 18px #b8474928}.home-photo:hover img{transform:scale(1.035);filter:sepia(.08) saturate(.95) contrast(1.12)}}
+@media(max-width:850px){.home-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-photo-grid::before{display:none}.home-photo:last-child{grid-column:1/-1}}
+@media(max-width:600px){.home-photo-strip{margin-top:32px;padding-top:21px}.home-photo-heading{display:block}.home-photo-heading>p{margin-top:12px}.home-photo-grid{grid-template-columns:1fr}.home-photo:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.home-photo,.home-photo img{transition:none}.home-photo:hover img{transform:none}}
