@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d0c">
+  <meta name="description" content="Cómo la cantidad de visitantes modifica la intensidad visual y sonora de la instalación.">
+  <title>Interacción // Perfectamente Imperfecta</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon-tv.svg"><link rel="stylesheet" href="system.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="control-rail">
+  <a class="brand" href="index.html" aria-label="Perfectamente Imperfecta, canal cero"><img class="brand-logo" src="../images/logo-perfectamente.svg" alt="Logo de Perfectamente Imperfecta"></a>
+  
+  <button class="menu-toggle" type="button" aria-label="Abrir navegación" aria-controls="nav-principal" aria-expanded="false"><span aria-hidden="true"></span></button>
+  <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+    <a href="index.html"><span class="nav-index">00</span><span>Inicio</span><span class="nav-glyph">↗</span></a>
+    <a href="obra.html#obra"><span class="nav-index">01</span><span>La obra</span><span class="nav-glyph">↗</span></a>
+    <a href="experiencia.html#experiencia"><span class="nav-index">02</span><span>Qué vas a ver</span><span class="nav-glyph">↗</span></a>
+    <a href="interaccion.html#interaccion"><span class="nav-index">03</span><span>Interacción</span><span class="nav-glyph">↗</span></a>
+    <a href="archivo.html#archivo"><span class="nav-index">04</span><span>Galería</span><span class="nav-glyph">↗</span></a>
+    <a href="sobre-mi.html#sobre-mi"><span class="nav-index">05</span><span>Sobre mí</span><span class="nav-glyph">↗</span></a>
+    <a href="visita.html#visita"><span class="nav-index">06</span><span>Visitala</span><span class="nav-glyph">↗</span></a>
+  </nav>
+  <div class="rail-status"><strong>PERFECTAMENTE IMPERFECTA</strong><span>FORMATO:</span> INSTALACIÓN PRESENCIAL</div>
+  
+</header><main>
+<div class="page-body">
+  <div class="page-mast"><span>SECCIÓN 03 // INTERACCIÓN</span><strong>CÓMO RESPONDE LA OBRA</strong></div>
+  <section id="interaccion"><div class="interaction-intro"><span class="micro-label">DETECCIÓN DE PRESENCIA</span><h1>La cantidad de visitantes<br><em>modifica la señal.</em></h1><p>El sistema registra cuántas personas hay en la sala. Con una persona, las pantallas se encienden. Al sumarse visitantes, aumentan gradualmente la distorsión de imagen y audio.</p></div>
+    <div class="signal-flow reveal"><article class="flow-node" data-code="ENTRADA / 01"><h2>Personas presentes</h2><p>La cantidad de visitantes funciona como dato de entrada para la experiencia visual.</p></article><div class="flow-bridge" aria-hidden="true"><span>››</span></div><article class="flow-node" data-code="RESPUESTA / 02"><h2>Intensidad de señal</h2><p>El sistema acelera o desacelera la distorsión de imagen.</p></article></div>
+    <div class="preexisting-collapse reveal"><strong>EL DETERIORO YA ESTÁ EN CURSO</strong><p>La presencia del público modifica su intensidad, pero no causa el colapso de la máquina.</p></div>
+    <section class="presence-demo reveal" aria-labelledby="demo-title">
+      <div class="demo-copy">
+        <span class="micro-label">PRUEBA INTERACTIVA</span><h2 id="demo-title">Simulación de la interacción</h2>
+        <p>Usá el control para representar la cantidad de visitantes. Con una persona, la pantalla se enciende; al sumar visitantes, aumenta la distorsión visual.</p>
+        <label for="presence-level">Personas presentes <span>simulación manual</span></label>
+        <input id="presence-level" type="range" min="0" max="6" value="0" step="1" aria-describedby="presence-output">
+        <div class="demo-readout"><output id="presence-output" for="presence-level" aria-live="polite">0 personas</output><span id="signal-state">APAGADA</span></div>
+        <div class="demo-meter" aria-hidden="true"><span id="demo-meter-fill"></span></div>
+        <p class="demo-note">Esta demostración modifica la imagen en pantalla. En la instalación, el audio también aumenta su distorsión. La máquina ya está en proceso de deterioro; la presencia no provoca el colapso.</p>
+      </div>
+      <div class="tv-demo" id="demo-screen" data-state="off" style="--demo-intensity:0" role="img" aria-label="Televisor apagado, sin visitantes">
+        <div class="tv-body"><div class="tv-bezel"><div class="tv-glass"><canvas class="signal-canvas" id="signal-canvas" width="640" height="480" aria-hidden="true"></canvas><span class="tv-scan" aria-hidden="true"></span><span class="tv-static" aria-hidden="true"></span><span class="tv-tear" aria-hidden="true"></span></div></div><div class="tv-controls" aria-hidden="true"><span class="tv-led"></span><span class="tv-knob"></span><span class="tv-knob small"></span><small>PI—01</small></div></div>
+        <span class="demo-screen-label" id="tv-label">SIN SEÑAL / APAGADA</span>
+      </div></section>
+  </section>
+</div></main>
+<footer class="site-footer"><div><strong>ROMINA ALEJANDRA GONZÁLEZ</strong>PERFECTAMENTE IMPERFECTA / 2026</div><a class="footer-contact" href="sobre-mi.html#contacto">SOBRE MÍ / CONTACTO ↗</a></footer>
+<script src="system.js" defer></script></body>
+</html>
+
+
+
+
+
+
+
+

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 125" role="img" aria-labelledby="title desc">
+  <title id="title">Perfectamente Imperfecta</title>
+  <desc id="desc">Tres televisores analógicos superpuestos junto al nombre de la obra.</desc>
+  <g fill="#171211" stroke="#e9dfd7" stroke-width="2.4" stroke-linejoin="round">
+    <g transform="rotate(-8 39 35)">
+      <rect x="8" y="14" width="57" height="43" rx="7"/>
+      <rect x="14" y="20" width="45" height="29" rx="8" fill="#0d0b0a" stroke="#8b7468" stroke-width="1.2"/>
+    </g>
+    <g transform="rotate(7 73 34)">
+      <rect x="47" y="10" width="54" height="43" rx="7"/>
+      <rect x="53" y="16" width="42" height="29" rx="8" fill="#0d0b0a" stroke="#8b7468" stroke-width="1.2"/>
+    </g>
+    <g transform="rotate(-2 58 70)">
+      <rect x="24" y="45" width="68" height="54" rx="9"/>
+      <rect x="31" y="52" width="54" height="37" rx="10" fill="#0d0b0a" stroke="#a68a7d" stroke-width="1.3"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#d8c9bd" stroke-width="1.2" opacity=".7">
+    <path d="M19 27h35M18 32h35M18 37h35M56 24h32M55 29h33M55 34h32"/>
+    <path d="M37 64h40M36 69h41M36 74h41M36 79h40"/>
+  </g>
+  <path d="M35 97c-2 12 10 12 8 20m36-18c-1 9 8 10 7 18" fill="none" stroke="#8b7468" stroke-width="2" stroke-linecap="round"/>
+  <path d="M38 75h10l5-10 7 20 7-10h14" fill="none" stroke="#b84749" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="56" fill="#eee4dc" font-family="Georgia, 'Times New Roman', serif" font-size="37" letter-spacing="-.8">Perfectamente</text>
+  <text x="126" y="94" fill="#bd6662" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" letter-spacing="-.8">Imperfecta</text>
+  <text x="127" y="116" fill="#b2a098" font-family="Consolas, monospace" font-size="7" letter-spacing="1.5">INSTALACIÓN AUDIOVISUAL</text>
+</svg>

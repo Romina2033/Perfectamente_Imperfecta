@@ -1,0 +1,30 @@
+PERFECTAMENTE IMPERFECTA — SITIO PROMOCIONAL
+
+Abrí index.html para entrar a la web. Cada pestaña lleva a una página diferente y el menú se adapta a celulares.
+
+PÁGINAS EDITABLES
+- index.html: portada, descripción breve y datos principales.
+- obra.html: concepto y elementos de la instalación.
+- experiencia.html: qué va a ver el público.
+- interaccion.html: explicación y simulación de la respuesta del sistema.
+- archivo.html: galería con fotos ampliables.
+- sobre-mi.html: perfil de la autora, formación, rol y contacto editable.
+- visita.html: sede relevada, dirección, disponibilidad del espacio y contacto de La Rural.
+
+Los textos se editan directamente en cada archivo HTML. Los datos personales de contacto se editan en sobre-mi.html.
+
+Las imágenes originales se conservan sin cambios. Los recortes limpios están en ../images/recortes-consigna. La galería ya usa una selección de esas fotos.
+
+La simulación usa un control manual para representar la cantidad de visitantes. En la instalación real, esa información se obtiene con detección de presencia. Con una persona se encienden las pantallas; al aumentar la cantidad, sube gradualmente la distorsión. La máquina ya está atravesando un colapso interno; el público no lo causa.
+
+system.css controla estructura, colores, texturas y animaciones. system.js controla navegación, galería y simulación. Conservá la carpeta images junto a cyberpunk para que funcionen todos los recursos.
+
+
+El nuevo logotipo, con un conjunto de televisores de tubo y el nombre de la obra, está en ../images/logo-perfectamente.svg. Podés editarlo como SVG.
+
+
+Los videos de la portada, el recorrido y la galería están en ../images/videos. Se reproducen en loop y en silencio; el sonido no se activa en la web.
+
+
+La pestaña sobre-mi.html usa el recorte cuadrado romina-gonzalez-square.png en un marco de televisor; el archivo romina-gonzalez.png conserva la foto original. Los enlaces personales están en esa misma página y se pueden actualizar desde su HTML.
+
