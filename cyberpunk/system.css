@@ -209,7 +209,13 @@ body:after{opacity:.08;background-image:repeating-linear-gradient(0deg,transpare
 .home-spec>span{color:var(--red);font:9px var(--mono);letter-spacing:.1em}
 .home-spec h3{margin:19px 0 8px;color:var(--cyan);font:600 19px var(--display)}
 .home-spec p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+.home-spec{position:relative;isolation:isolate;overflow:hidden;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.home-spec::before{content:'';position:absolute;inset:-40% 0;z-index:0;pointer-events:none;opacity:0;background:repeating-linear-gradient(0deg,transparent 0 3px,#c28d7815 4px 5px)}
+.home-spec>*{position:relative;z-index:1}
 .coordinate dd{overflow-wrap:anywhere}
 .access-contact span{overflow-wrap:anywhere}
 @media(max-width:850px){.home-spec-grid{grid-template-columns:1fr}.home-spec{min-height:0;border-right:0;border-bottom:1px solid var(--line)}.home-spec:last-child{border-bottom:0}}
 @media(max-width:700px){.home-specs{margin-top:32px;padding-top:21px}.home-specs-heading{display:block}.home-specs-heading>p{margin-top:12px}.home-spec{padding:18px}.home-spec h3{margin-top:13px}}
+@media(hover:hover){.home-spec:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 10px 24px #0005,0 0 18px #b8474928}.home-spec:hover::before{opacity:1;animation:home-spec-scan 1.4s linear infinite}}
+@keyframes home-spec-scan{from{transform:translateY(-22%)}to{transform:translateY(22%)}}
+@media(prefers-reduced-motion:reduce){.home-spec{transition:none}.home-spec:hover{transform:none}.home-spec:hover::before{animation:none;opacity:0}}
