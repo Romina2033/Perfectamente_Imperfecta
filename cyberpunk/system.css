@@ -198,3 +198,18 @@ body:after{opacity:.08;background-image:repeating-linear-gradient(0deg,transpare
 @media(max-width:900px){.about-layout{grid-template-columns:1fr;gap:28px}.about-side{width:min(100%,540px);justify-self:center}.about-card{max-width:none}.about-contact{grid-template-columns:1fr;gap:18px}}
 @media(max-width:700px){.about-layout{padding:20px 0 34px}.about-title{font-size:clamp(42px,11vw,60px)}.about-summary{font-size:18px}.about-card{padding:18px}.about-card strong{font-size:16px}.about-contact{padding-top:32px}.contact-list div{grid-template-columns:100px 1fr;gap:12px}.contact-list dd{font-size:16px}}
 @media(max-width:700px){.sequence-item h2{font-size:21px}.sequence-item p{font-size:18px}.reading dd{font-size:17px}.promo-facts strong{font-size:15px}}
+
+.home-specs{margin:46px 0 12px;padding:26px 0 0;border-top:1px solid var(--line)}
+.home-specs-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:22px}
+.home-specs-heading h2{margin:9px 0 0;color:var(--text);font:500 clamp(26px,3.5vw,40px)/1.1 'Playfair Display',Georgia,serif}
+.home-specs-heading>p{max-width:440px;margin:0;color:var(--muted);font-size:16px}
+.home-spec-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.home-spec{min-height:180px;padding:20px;border-right:1px solid var(--line);background:linear-gradient(145deg,#1c1514,#120e0d)}
+.home-spec:last-child{border-right:0}
+.home-spec>span{color:var(--red);font:9px var(--mono);letter-spacing:.1em}
+.home-spec h3{margin:19px 0 8px;color:var(--cyan);font:600 19px var(--display)}
+.home-spec p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+.coordinate dd{overflow-wrap:anywhere}
+.access-contact span{overflow-wrap:anywhere}
+@media(max-width:850px){.home-spec-grid{grid-template-columns:1fr}.home-spec{min-height:0;border-right:0;border-bottom:1px solid var(--line)}.home-spec:last-child{border-bottom:0}}
+@media(max-width:700px){.home-specs{margin-top:32px;padding-top:21px}.home-specs-heading{display:block}.home-specs-heading>p{margin-top:12px}.home-spec{padding:18px}.home-spec h3{margin-top:13px}}

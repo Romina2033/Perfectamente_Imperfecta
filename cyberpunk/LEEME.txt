@@ -9,7 +9,7 @@ PÁGINAS EDITABLES
 - interaccion.html: explicación y simulación de la respuesta del sistema.
 - archivo.html: galería con fotos ampliables.
 - sobre-mi.html: perfil de la autora, formación, rol y contacto editable.
-- visita.html: sede relevada, dirección, disponibilidad del espacio y contacto de La Rural.
+- visita.html: dirección y acceso de referencia, horarios, transporte, condiciones por lluvia y contacto de La Rural.
 
 Los textos se editan directamente en cada archivo HTML. Los datos personales de contacto se editan en sobre-mi.html.
 
